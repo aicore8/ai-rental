@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.7](https://github.com/aicore8/ai-rental/compare/v0.1.6...v0.1.7) (2026-12-22)
+
+
+### Documentation
+
+* menus, prompts and progress come from ai-lib ([254d30d](https://github.com/aicore8/ai-rental/commit/254d30d31bfdad37c5e59287cbbdc987423a4d86))
+* **rules:** match the note to the current code ([f890f32](https://github.com/aicore8/ai-rental/commit/f890f32390f6da843435b02634a7cfb955c01155))
+
 ## [0.1.6](https://github.com/aicore8/ai-rental/compare/v0.1.5...v0.1.6) (2026-11-18)
 
 
